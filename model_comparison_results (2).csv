@@ -1,0 +1,4 @@
+Model,Accuracy,False Positives,False Negatives,Net Value
+Default,0.8346686088856519,1126,917,-991
+Manual Tuning,0.900623128591082,204,1024,-1674
+Grid Search,0.8968196164117505,259,1016,-1609
